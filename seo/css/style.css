@@ -72058,3 +72058,71 @@ body .is-layout-grid {
 .signup-form--success.sent {
   display: block;
 }
+
+/* Hide Home menu item on mobile screens less than 700px */
+@media (max-width: 699px) {
+  #nav-menu-item-1 {
+    display: none !important;
+  }
+}
+
+/* Remove background images from menu and use solid dark purple (all screen sizes) */
+.nav-main__wrap {
+  background-image: none !important;
+  background-color: #1a0a2e !important;
+}
+
+.nav-main__wrap:before,
+.nav-main__wrap:after {
+  display: none !important;
+}
+
+/* Hide Home menu item on mobile screens less than 700px */
+@media (max-width: 699px) {
+  #nav-menu-item-1 {
+    display: none !important;
+  }
+}
+
+/* Remove background images from menu and use solid dark purple (all screen sizes) */
+.nav-main__wrap {
+  background-image: none !important;
+  background-color: #1a0a2e !important;
+}
+
+.nav-main__wrap:before,
+.nav-main__wrap:after {
+  display: none !important;
+}
+
+/* RNSINONE Footer Styles */
+.menu-footer-container ul.menu li a {
+    transition: all 0.3s ease;
+    position: relative;
+    padding-left: 0;
+    display: inline-block;
+}
+.menu-footer-container ul.menu li a:hover {
+    color: #00e5cc !important; /* Cyan accent */
+    padding-left: 10px;
+    opacity: 1 !important;
+}
+.widgettitle {
+    position: relative;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+.widgettitle:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40px;
+    height: 3px;
+    background: linear-gradient(90deg, #00e5cc, #9536E5); /* Gradient accent */
+    border-radius: 2px;
+}
+.footer-services {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 40px;
+}
